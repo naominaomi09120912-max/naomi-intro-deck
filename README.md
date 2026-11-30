@@ -1,6 +1,6 @@
 # 黃裕棻 Naomi Huang｜自我介紹簡報
 
-網頁版自我介紹簡報（Desert Rose 配色，上台簡報模式）。
+網頁版自我介紹簡報（打版工作室風格：裁切墊綠、版型紙白、劃粉藍；上台簡報模式）。
 
 - **線上播放：** https://naominaomi09120912-max.github.io/naomi-intro-deck/
 - **PDF 下載：** [naomi-intro.pdf](naomi-intro.pdf)

@@ -6,251 +6,136 @@
 <title>黃裕棻 Naomi Huang｜自我介紹</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap">
 <style>
 :root {
-  --green: #5D2E46;
-  --green2: #8A4F42;
-  --paper: #F6EEE7;
-  --paper2: #E8D5C4;
-  --gold: #D4A5A5;
-  --rust: #8A4F42;
-  --ink: #3A1C2C;
-  --soft: #5E4650;
-  --softdark: #EAD3D3;
+  --mat: #1F5446;
+  --matline: #B9D8C6;
+  --paper: #F3F4EF;
+  --ink: #1B1F1D;
+  --chalk: #2E4FD1;
+  --pencil: #5F635E;
 }
-body { font-family: 'Noto Sans TC', Arial, sans-serif; }
-section { padding: 128px; background: var(--paper); color: var(--ink); box-sizing: border-box; display: flex; flex-direction: column; }
-section.dark { background: var(--green); color: var(--paper); }
-section.accent { background: var(--rust); color: var(--paper); }
-h1, h2, h3 { font-family: 'Noto Sans TC', Arial, sans-serif; margin: 0; }
-h2 { font-size: 72px; font-weight: 700; line-height: 1.25; }
-h3 { font-size: 40px; font-weight: 600; line-height: 1.3; }
-p { margin: 0; font-size: 32px; line-height: 1.6; }
-.eyebrow { font-size: 28px; letter-spacing: 6px; font-weight: 500; color: var(--rust); margin-bottom: 24px; }
-section.dark .eyebrow, section.accent .eyebrow { color: var(--gold); }
-section.accent .eyebrow { color: var(--paper2); }
-.body { color: var(--soft); }
-section.dark .body { color: var(--softdark); }
-.frame { position: absolute; left: 48px; top: 48px; width: 1824px; height: 984px; box-sizing: border-box; border: 2px solid var(--gold); border-radius: 24px; }
+body { font-family: 'Noto Sans TC', Arial, sans-serif; color: var(--ink); }
+section { padding: 128px; box-sizing: border-box; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); }
+section.mat { background: var(--mat); color: var(--paper); }
+section.chalk { background: var(--chalk); color: var(--paper); }
+h1, h2, h3 { margin: 0; font-family: 'Noto Serif TC', Georgia, serif; font-weight: 900; }
+h2 { font-size: 88px; line-height: 1.15; letter-spacing: -1px; }
+h3 { font-size: 48px; line-height: 1.25; font-weight: 700; }
+p { margin: 0; font-size: 34px; line-height: 1.6; }
+.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.hand { font-family: 'LXGW WenKai TC', 'Noto Serif TC', serif; }
 
-/* cover */
-.cover-name { font-size: 176px; font-weight: 700; line-height: 1.1; color: var(--paper); }
-.cover-en { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 64px; font-weight: 500; letter-spacing: 4px; color: var(--gold); margin-top: 16px; }
-.cover-rule { width: 160px; height: 4px; background: var(--gold); margin: 56px 0 40px; }
-.cover-tag { font-size: 44px; color: var(--paper); }
-.cover-foot { position: absolute; left: 128px; bottom: 112px; width: 1664px; font-size: 28px; color: var(--softdark); }
+/* cover + thanks */
+.piece { position: absolute; left: 1120px; top: 150px; width: 620px; height: 760px; }
+.piece-label { position: absolute; left: 1250px; top: 520px; width: 330px; text-align: center; color: var(--matline); }
+.piece-label .pl-big { font-size: 52px; line-height: 1.3; color: var(--paper); }
+.piece-label .pl-small { font-size: 30px; }
+.name { font-size: 230px; line-height: 1.05; color: var(--paper); letter-spacing: 4px; }
+.en { font-size: 64px; color: var(--matline); margin-top: 8px; }
+.role { font-size: 40px; color: var(--paper); margin-top: 56px; }
+.foot { position: absolute; left: 128px; bottom: 96px; width: 940px; font-size: 28px; color: var(--matline); }
+.thanks { font-size: 180px; line-height: 1.1; color: var(--paper); }
+.contact { font-size: 36px; color: var(--matline); margin-top: 48px; line-height: 1.7; }
 
-/* about */
-.two { display: flex; gap: 96px; margin-top: 64px; flex: 1; }
-.two .lead { flex: 1.2; }
-.facts { flex: 1; display: flex; flex-direction: column; gap: 24px; }
-.fact { background: var(--paper2); border-radius: 16px; padding: 24px 32px; }
-.fact .k { font-size: 24px; letter-spacing: 4px; color: var(--rust); font-weight: 500; }
-.fact .v { font-size: 30px; color: var(--ink); line-height: 1.5; }
-.pills { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
-.pill { font-size: 28px; padding: 8px 28px; border-radius: 999px; border: 2px solid var(--green); color: var(--green); }
+/* about: statement + hang tags */
+.about-body { display: flex; gap: 96px; margin-top: 72px; align-items: flex-start; }
+.about-lead { width: 860px; display: flex; flex-direction: column; gap: 40px; }
+.about-lead .lead { color: var(--pencil); }
+.traits { display: flex; gap: 40px; flex-wrap: wrap; }
+.trait { font-size: 44px; color: var(--chalk); border-bottom: 4px solid var(--chalk); padding-bottom: 2px; }
+.tags { flex: 1; display: flex; flex-direction: column; gap: 32px; }
+.tag { position: relative; border: 3px solid var(--ink); background: #FFFFFF; padding: 32px 40px 32px 112px; }
+.tag-hole { position: absolute; left: 40px; top: 44px; width: 36px; height: 36px; background: var(--paper); border: 3px solid var(--ink); }
+.tag .big { font-family: 'Noto Serif TC', Georgia, serif; font-weight: 900; font-size: 96px; line-height: 1; }
+.tag .cap { font-size: 30px; line-height: 1.5; color: var(--pencil); margin-top: 12px; }
 
-/* journey */
-.timeline { display: flex; flex-direction: column; margin-top: 48px; }
-.row { display: flex; gap: 48px; padding: 14px 0; border-top: 2px solid var(--paper2); align-items: baseline; }
-.row .yr { width: 240px; font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 32px; font-weight: 700; color: var(--rust); }
-.row .what { flex: 1; font-size: 32px; font-weight: 500; color: var(--ink); }
-.row .note { width: 560px; font-size: 26px; color: var(--soft); }
+/* work: steps along a seam */
+.work-col { width: 820px; display: flex; flex-direction: column; gap: 40px; margin-top: 56px; }
+.work-col .lead { color: var(--pencil); }
+.seam { border-left: 3px dashed var(--chalk); padding-left: 40px; display: flex; flex-direction: column; gap: 22px; }
+.stepline { display: flex; gap: 24px; align-items: baseline; }
+.stepline .sn { font-family: 'Noto Serif TC', Georgia, serif; font-weight: 900; font-size: 40px; color: var(--chalk); width: 36px; }
+.stepline .st { font-size: 34px; }
+.photo-cap { position: absolute; left: 1000px; top: 780px; width: 792px; font-size: 30px; color: var(--pencil); }
 
-/* work */
-.work { display: flex; gap: 80px; margin-top: 56px; flex: 1; }
-.work .text { flex: 1; }
-.work ul { margin: 32px 0 0; padding-left: 40px; font-size: 30px; line-height: 1.7; color: var(--softdark); }
-.ph { width: 820px; height: 600px; box-sizing: border-box; border: 3px dashed var(--gold); border-radius: 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 48px; }
-.ph p { font-size: 28px; text-align: center; color: var(--softdark); }
-.ph .ph-title { font-size: 36px; color: var(--gold); font-weight: 700; margin-bottom: 16px; }
+/* skills: columns on the cutting mat */
+.cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 64px; margin-top: auto; }
+.col { border-top: 3px solid var(--matline); padding-top: 32px; display: flex; flex-direction: column; gap: 20px; }
+.col h3 { color: var(--paper); }
+.col .items { font-size: 36px; line-height: 1.7; color: var(--matline); }
 
-/* skills / life cards */
-.cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; margin-top: 64px; }
-.card { background: var(--paper2); border-radius: 24px; padding: 48px; }
-.card .num { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 28px; color: var(--rust); font-weight: 700; margin-bottom: 12px; }
-.card .list { font-size: 30px; line-height: 1.75; color: var(--soft); margin-top: 20px; }
-.cards.six .card { padding: 36px 40px; }
-.cards.six .card .list { margin-top: 8px; font-size: 28px; }
+/* life: index */
+.index { display: grid; grid-template-columns: 1fr 1fr; column-gap: 96px; margin-top: auto; }
+.entry { border-top: 2px dashed #8E928C; padding: 26px 0 30px; display: flex; flex-direction: column; gap: 6px; }
+.entry h3 { font-size: 56px; font-weight: 900; }
+.entry .desc { font-size: 32px; color: var(--pencil); }
 
-/* values */
-.values { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-top: 56px; }
-.val { border: 2px solid var(--gold); border-radius: 16px; padding: 28px 32px; display: flex; gap: 24px; align-items: baseline; }
-.val .n { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 28px; color: var(--gold); }
-.val .t { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 44px; font-weight: 600; color: var(--paper); }
-.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: var(--softdark); }
-
-/* next */
-.quote { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 52px; line-height: 1.5; font-weight: 600; color: var(--paper); margin-top: 24px; }
-.dirs { display: flex; gap: 32px; margin-top: 72px; }
-.dir { flex: 1; border-top: 3px solid var(--paper2); padding-top: 24px; }
-.dir .t { font-size: 36px; font-weight: 700; color: var(--paper); }
-.dir .d { font-size: 28px; color: var(--paper2); margin-top: 8px; }
+/* next: chalk statement */
+.quote { font-size: 72px; line-height: 1.45; color: var(--paper); }
+.dirs { display: flex; gap: 64px; margin-top: auto; }
+.dir { flex: 1; border-top: 3px solid var(--paper); padding-top: 28px; }
+.dir .t { font-size: 40px; font-weight: 700; color: var(--paper); }
+.dir .d { font-size: 30px; color: #DCE2FA; margin-top: 8px; }
 
 /* business card */
-.bcards { display: flex; gap: 64px; margin-top: 64px; justify-content: center; }
-.bc { width: 760px; height: 456px; box-sizing: border-box; border-radius: 20px; padding: 56px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 16px 40px rgba(93,46,70,0.22); }
-.bc.front { background: var(--green); border: 2px solid var(--gold); }
-.bc.back { background: #FFF8F3; border: 2px solid var(--paper2); }
-.bc .bname { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 72px; font-weight: 700; color: var(--paper); line-height: 1.1; }
-.bc .ben { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 36px; font-weight: 500; letter-spacing: 2px; color: var(--gold); margin-top: 8px; }
-.bc .brole { font-size: 26px; color: var(--softdark); letter-spacing: 2px; }
-.bc .bline { font-size: 28px; color: var(--ink); line-height: 1.8; }
-.bc .bk { color: var(--rust); font-weight: 700; }
-.bc .bmotto { font-family: 'Noto Sans TC', Arial, sans-serif; font-size: 28px; color: var(--soft); }
-.caption { text-align: center; font-size: 24px; color: var(--soft); margin-top: 40px; }
+.bcards { display: flex; gap: 72px; margin-top: 72px; }
+.bc { position: relative; width: 760px; height: 456px; box-sizing: border-box; padding: 56px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.bc-front { background: var(--mat); }
+.bc-back { background: #FFFFFF; border: 3px solid var(--ink); }
+.bc-grid { position: absolute; left: 0; top: 0; width: 760px; height: 456px; }
+.bc-seam { position: absolute; left: 22px; top: 22px; width: 710px; height: 406px; box-sizing: border-box; border: 2px dashed var(--chalk); }
+.bc .bname { font-family: 'Noto Serif TC', Georgia, serif; font-weight: 900; font-size: 88px; line-height: 1.05; color: var(--paper); }
+.bc .ben { font-size: 40px; color: var(--matline); margin-top: 8px; }
+.bc .brole { font-size: 28px; color: var(--paper); }
+.bc .bline { font-size: 30px; line-height: 1.9; color: var(--ink); }
+.bc .bk { color: var(--chalk); font-weight: 700; }
+.bc .bhand { font-size: 34px; color: var(--chalk); }
+.caption { font-size: 26px; color: var(--pencil); margin-top: 40px; }
 
-/* thanks */
-.thanks { font-size: 144px; font-weight: 700; color: var(--paper); }
-.contact { font-size: 36px; color: var(--softdark); margin-top: 48px; line-height: 1.7; }
-
-/* motion */
-@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
-.in { animation: rise 600ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
-
-/* ---- geometry (Midnight Galaxy, energetic) ---- */
-section.dark { background: linear-gradient(135deg, #5D2E46 0%, #7A3E52 100%); }
-section.accent { background: linear-gradient(135deg, #8A4F42 0%, #5D2E46 100%); }
-.g { position: absolute; }
-@keyframes gfade { from { opacity: 0; } to { opacity: 1; } }
-@keyframes gspin { from { opacity: 0; transform: rotate(-90deg); } to { opacity: 1; transform: rotate(0deg); } }
-@keyframes gsq { from { opacity: 0; transform: rotate(0deg); } to { opacity: 1; transform: rotate(45deg); } }
-x-shape.g { animation: gfade 700ms ease-out both; animation-delay: calc(var(--d, 0) * 150ms); }
-svg.g { animation: gspin 900ms ease-out both; animation-delay: calc(var(--d, 0) * 150ms); }
-.g-sq { box-sizing: border-box; transform: rotate(45deg); animation: gsq 900ms ease-out both; animation-delay: calc(var(--d, 0) * 150ms); }
-
-/* light slides: top-right cluster + corners */
-.g-disc { left: 1592px; top: 64px; width: 200px; height: 200px; background: #8A4F42; }
-.g-ring { left: 1470px; top: 140px; width: 190px; height: 190px; background: transparent; border: 5px solid #D4A5A5; }
-.g-tri { left: 1388px; top: 76px; width: 112px; height: 98px; }
-.g-dots { left: 1600px; top: 830px; width: 192px; height: 112px; }
-.g-sq { left: 72px; top: 880px; width: 52px; height: 52px; border: 5px solid #8A4F42; }
-.dark .g-sq, .accent .g-sq { border-color: #D4A5A5; }
-.dark .g-disc { background: #D4A5A5; }
-.dark .g-ring { border-color: #FBF1EA; }
-.accent .g-disc { background: #5D2E46; }
-.accent .g-ring { border-color: #FBF1EA; }
-
-/* cover & thanks: big composition on the right */
-.c-disc { left: 1180px; top: 200px; width: 540px; height: 540px; background: #8A4F42; }
-.c-ring { left: 1080px; top: 400px; width: 420px; height: 420px; background: transparent; border: 6px solid #D4A5A5; }
-.c-dot { left: 1150px; top: 236px; width: 72px; height: 72px; background: #FBF1EA; }
-.c-tri { left: 1560px; top: 110px; width: 200px; height: 174px; }
-.c-dots { left: 1500px; top: 720px; width: 256px; height: 160px; }
-.c-sq { left: 1700px; top: 560px; width: 64px; height: 64px; border: 6px solid #FBF1EA; }
-
-/* ---- livelier text boxes ---- */
-/* about */
-.ab { display: flex; gap: 80px; margin-top: 56px; align-items: flex-start; }
-.ab-lead { flex: 1.1; }
-.ab-stats { flex: 1; display: flex; flex-direction: column; gap: 24px; }
-.stat { border-radius: 28px; padding: 28px 40px; display: flex; flex-direction: column; gap: 6px; }
-.stat .big { font-size: 88px; font-weight: 700; line-height: 1; letter-spacing: -2px; }
-.stat .cap { font-size: 28px; line-height: 1.45; }
-.dark-stat { background: #5D2E46; }
-.dark-stat .big { color: #D4A5A5; }
-.dark-stat .cap { color: #FBF1EA; }
-.light-stat { background: #FFFBF7; border: 3px solid #8A4F42; }
-.light-stat .big { color: #8A4F42; }
-.light-stat .cap { color: #5D2E46; }
-.shift { margin-left: 72px; margin-right: -24px; }
-.pill.fill { background: #8A4F42; border-color: #8A4F42; color: #FFF8F3; }
-.pill.soft { background: #E8D5C4; border-color: #E8D5C4; color: #5D2E46; }
-.pill.tilt { transform: rotate(-4deg); }
-
-/* work steps */
-.wk { margin-top: 48px; width: 860px; display: flex; flex-direction: column; gap: 32px; }
-.steps { display: flex; flex-direction: column; gap: 18px; }
-.step { display: flex; gap: 24px; align-items: center; }
-.step .sn { width: 60px; height: 60px; border-radius: 50%; background: #D4A5A5; color: #5D2E46; font-size: 30px; font-weight: 700; display: flex; align-items: center; justify-content: center; line-height: 1; }
-.step .st { font-size: 30px; color: #FBF1EA; }
-
-/* skills: staggered cards with chips */
-.sk { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; margin-top: 56px; align-items: start; }
-.skc { background: #E8D5C4; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 18px; }
-.skc.hot { background: #8A4F42; }
-.skc.hot h3 { color: #FFF8F3; }
-.skc.drop { margin-top: 56px; }
-.skc .glyph { width: 72px; height: 72px; border-radius: 50%; background: #5D2E46; color: #D4A5A5; font-size: 36px; font-weight: 700; display: flex; align-items: center; justify-content: center; line-height: 1; }
-.skc.hot .glyph { background: #FBF1EA; color: #8A4F42; }
-.chips { display: flex; flex-wrap: wrap; gap: 12px; }
-.chip { font-size: 26px; line-height: 1.4; padding: 6px 20px; border-radius: 999px; background: #FFF8F3; color: #5D2E46; }
-
-/* life: bento */
-.bento { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 28px; margin-top: 56px; }
-.bx { background: #E8D5C4; border-radius: 28px; padding: 32px 36px; display: flex; flex-direction: column; gap: 10px; }
-.bx.wide { grid-column: span 2; }
-.bx h3 { font-size: 40px; }
-.bx .bt { font-size: 28px; line-height: 1.5; color: #5E4650; }
-.bx.deep { background: #5D2E46; }
-.bx.deep h3 { color: #D4A5A5; }
-.bx.deep .bt { color: #FBF1EA; }
-.bx.blue { background: #8A4F42; }
-.bx.blue h3, .bx.blue .bt { color: #FFF8F3; }
-.bx.tilt { transform: rotate(3deg); background: #FFFBF7; border: 3px solid #D4A5A5; }
-
-/* next */
-.quote { color: #EAD3D3; }
-.quote .hl { color: #FFFBF7; }
-.dirs { gap: 32px; margin-top: 64px; align-items: flex-start; }
-.dir { border-top: none; padding: 32px 36px; border-radius: 28px; background: rgba(251,241,234,0.10); border: 2px solid rgba(251,241,234,0.28); }
-.dir.up { margin-top: -32px; }
-.dir .dn { font-size: 28px; font-weight: 700; color: #FBF1EA; letter-spacing: 2px; margin-bottom: 8px; }
-.dir .d { color: #FBF1EA; }
-@keyframes fo { from { opacity: 0; } to { opacity: 1; } }
-.fo { animation: fo 600ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
-
-/* ---- stage mode: bigger, back-of-room readable type ---- */
-h2 { font-size: 80px; line-height: 1.2; letter-spacing: -1px; }
-p { font-size: 34px; line-height: 1.55; }
-.body { font-size: 34px; }
-.eyebrow { font-size: 28px; font-weight: 700; }
-.chip { font-size: 30px; padding: 6px 22px; }
-.stat .cap { font-size: 32px; }
-.stat .big { font-size: 96px; }
-.step .st { font-size: 34px; }
-.bx h3 { font-size: 44px; }
-.bx .bt { font-size: 32px; }
-.dir .t { font-size: 40px; }
-.dir .d { font-size: 30px; }
-.quote { font-size: 60px; line-height: 1.45; }
-.cover-tag { font-size: 48px; }
-.cover-foot { font-size: 30px; }
-.contact { font-size: 40px; }
-.bx { padding: 32px 28px; }
-.bx .bt { font-size: 30px; }
+/* the one orchestrated moment: the cover assembles */
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lift { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+.a-piece { animation: appear 1200ms ease-out both; }
+.a-label { animation: appear 800ms ease-out 900ms both; }
+.a-1 { animation: lift 700ms ease-out 200ms both; }
+.a-2 { animation: lift 700ms ease-out 420ms both; }
+.a-3 { animation: lift 700ms ease-out 640ms both; }
 
 
 /* ---- stage viewer ---- */
 x-shape { display: block; box-sizing: border-box; }
 x-shape[kind="ellipse"] { border-radius: 50%; }
-html, body { margin: 0; height: 100%; background: #1E0F17; overflow: hidden; }
+html, body { margin: 0; height: 100%; background: #0F2A23; overflow: hidden; }
 #stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
 #stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; display: none; overflow: hidden; }
 #stage > section.active { display: flex; }
+#stage > section { z-index: 0; }
+#stage .bg, #stage .bc-grid { z-index: -1; }
+#stage .bc { isolation: isolate; }
 section aside { display: none; }
 section p.pill { display: inline-block; }
 body.idle { cursor: none; }
-#progress { position: fixed; left: 0; bottom: 0; height: 5px; background: #D4A5A5; transition: width .3s ease; z-index: 5; }
-#hud { position: fixed; right: 16px; bottom: 14px; font: 14px/1 system-ui, sans-serif; color: #EAD3D3; z-index: 6; display: flex; gap: 6px; align-items: center; transition: opacity .3s; }
+#progress { position: fixed; left: 0; bottom: 0; height: 5px; background: #2E4FD1; transition: width .3s ease; z-index: 5; }
+#hud { position: fixed; right: 16px; bottom: 14px; font: 14px/1 system-ui, sans-serif; color: #B9D8C6; z-index: 6; display: flex; gap: 6px; align-items: center; transition: opacity .3s; }
 body.idle #hud { opacity: 0; }
-#hud button { background: rgba(30,15,23,.6); border: 1px solid #EAD3D3; color: inherit; border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
+#hud button { background: rgba(15,42,35,.6); border: 1px solid #B9D8C6; color: inherit; border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
 #blackout { position: fixed; inset: 0; background: #000; display: none; z-index: 9; }
 body.black #blackout { display: block; }
-#notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 38vh; overflow: auto; background: rgba(30,15,23,.94); color: #FBF1EA; font: 20px/1.6 "Noto Sans TC", system-ui, sans-serif; padding: 18px 28px 28px; display: none; z-index: 7; box-sizing: border-box; }
+#notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 38vh; overflow: auto; background: rgba(15,42,35,.95); color: #F3F4EF; font: 20px/1.6 "Noto Sans TC", system-ui, sans-serif; padding: 18px 28px 28px; display: none; z-index: 7; box-sizing: border-box; }
 body.show-notes #notes { display: block; }
-#notes .meta { font-size: 14px; color: #D4A5A5; letter-spacing: 2px; margin-bottom: 8px; display: flex; gap: 24px; }
-#help { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(30,15,23,.8); z-index: 8; }
+#notes .meta { font-size: 14px; color: #B9D8C6; letter-spacing: 2px; margin-bottom: 8px; display: flex; gap: 24px; }
+#help { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(15,42,35,.85); z-index: 8; }
 body.show-help #help { display: flex; }
-#help div { background: #FBF1EA; color: #3A1C2C; border-radius: 16px; padding: 28px 36px; font: 18px/1.9 "Noto Sans TC", system-ui, sans-serif; }
-#help kbd { display: inline-block; min-width: 28px; text-align: center; background: #E8D5C4; border-radius: 6px; padding: 0 8px; margin-right: 10px; font-family: inherit; }
+#help div { background: #F3F4EF; color: #1B1F1D; border-radius: 16px; padding: 28px 36px; font: 18px/1.9 "Noto Sans TC", system-ui, sans-serif; }
+#help kbd { display: inline-block; min-width: 28px; text-align: center; background: #DDE2D8; border-radius: 6px; padding: 0 8px; margin-right: 10px; font-family: inherit; }
 @media print {
   @page { size: 1920px 1080px; margin: 0; }
   html, body { overflow: visible; height: auto; background: none; }
   #stage { position: static; transform: none !important; width: auto; height: auto; }
   #stage > section { position: relative; display: flex !important; page-break-after: always; break-after: page; }
-  .in, .fo, .g, .g-sq { animation: none !important; }
+  .a-piece, .a-label, .a-1, .a-2, .a-3 { animation: none !important; }
   #hud, #progress, #notes, #help, #blackout { display: none !important; }
 }
 
@@ -258,131 +143,96 @@ body.show-help #help { display: flex; }
 </head>
 <body>
 <div id="stage">
-<section id="cover" class="dark" data-transition="fade" style="justify-content:center">
-<x-shape kind="ellipse" class="g c-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g c-ring" style="--d:1"></x-shape>
-<x-shape kind="ellipse" class="g c-dot" style="--d:2"></x-shape>
-<svg class="g c-tri" style="--d:3" aria-label="" width="200" height="174" viewBox="0 0 200 174"><polygon points="100,0 200,174 0,174" fill="#D4A5A5"/></svg>
-<svg class="g c-dots" style="--d:4" aria-label="" width="256" height="160" viewBox="0 0 256 160"><circle cx="16" cy="16" r="7" fill="#D4A5A5"/><circle cx="48" cy="16" r="7" fill="#D4A5A5"/><circle cx="80" cy="16" r="7" fill="#D4A5A5"/><circle cx="112" cy="16" r="7" fill="#D4A5A5"/><circle cx="144" cy="16" r="7" fill="#D4A5A5"/><circle cx="176" cy="16" r="7" fill="#D4A5A5"/><circle cx="208" cy="16" r="7" fill="#D4A5A5"/><circle cx="240" cy="16" r="7" fill="#D4A5A5"/><circle cx="16" cy="48" r="7" fill="#D4A5A5"/><circle cx="48" cy="48" r="7" fill="#D4A5A5"/><circle cx="80" cy="48" r="7" fill="#D4A5A5"/><circle cx="112" cy="48" r="7" fill="#D4A5A5"/><circle cx="144" cy="48" r="7" fill="#D4A5A5"/><circle cx="176" cy="48" r="7" fill="#D4A5A5"/><circle cx="208" cy="48" r="7" fill="#D4A5A5"/><circle cx="240" cy="48" r="7" fill="#D4A5A5"/><circle cx="16" cy="80" r="7" fill="#D4A5A5"/><circle cx="48" cy="80" r="7" fill="#D4A5A5"/><circle cx="80" cy="80" r="7" fill="#D4A5A5"/><circle cx="112" cy="80" r="7" fill="#D4A5A5"/><circle cx="144" cy="80" r="7" fill="#D4A5A5"/><circle cx="176" cy="80" r="7" fill="#D4A5A5"/><circle cx="208" cy="80" r="7" fill="#D4A5A5"/><circle cx="240" cy="80" r="7" fill="#D4A5A5"/><circle cx="16" cy="112" r="7" fill="#D4A5A5"/><circle cx="48" cy="112" r="7" fill="#D4A5A5"/><circle cx="80" cy="112" r="7" fill="#D4A5A5"/><circle cx="112" cy="112" r="7" fill="#D4A5A5"/><circle cx="144" cy="112" r="7" fill="#D4A5A5"/><circle cx="176" cy="112" r="7" fill="#D4A5A5"/><circle cx="208" cy="112" r="7" fill="#D4A5A5"/><circle cx="240" cy="112" r="7" fill="#D4A5A5"/><circle cx="16" cy="144" r="7" fill="#D4A5A5"/><circle cx="48" cy="144" r="7" fill="#D4A5A5"/><circle cx="80" cy="144" r="7" fill="#D4A5A5"/><circle cx="112" cy="144" r="7" fill="#D4A5A5"/><circle cx="144" cy="144" r="7" fill="#D4A5A5"/><circle cx="176" cy="144" r="7" fill="#D4A5A5"/><circle cx="208" cy="144" r="7" fill="#D4A5A5"/><circle cx="240" cy="144" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq c-sq" style="--d:5"></div>
-<div class="frame"></div>
-<p class="eyebrow in" style="--i:0">SELF INTRODUCTION · 自我介紹</p>
-<h1 class="cover-name in" style="--i:1">黃裕棻</h1>
-<p class="cover-en in" style="--i:2">Naomi Huang</p>
-<div class="cover-rule"></div>
-<p class="cover-tag in" style="--i:3">服裝設計 × 策展企劃 × 影像與文字</p>
-<p class="cover-foot">輔仁大學 織品服裝學系｜前 Lin Hui Chi 高級訂製服 設計助理</p>
+<section id="cover" class="mat" data-transition="fade" style="justify-content:center">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="mn-cover" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#2A6555" stroke-width="1.5"/></pattern><pattern id="mj-cover" width="240" height="240" patternUnits="userSpaceOnUse"><path d="M240 0H0V240" fill="none" stroke="#3C7D6A" stroke-width="2"/></pattern></defs><rect width="1920" height="1080" fill="url(#mn-cover)"/><rect width="1920" height="1080" fill="url(#mj-cover)"/></svg>
+<svg class="piece a-piece" aria-label="洋裝前片版型：裁切線、縫份虛線、尖褶、布紋線與剪口" width="620" height="760" viewBox="0 0 620 760"><path d="M200 40 L460 92 C440 190 462 272 540 334 L512 720 L60 702 L60 182 C140 172 186 122 200 40 Z" fill="#245C4D" stroke="#B9D8C6" stroke-width="4"/><path d="M200 40 L460 92 C440 190 462 272 540 334 L512 720 L60 702 L60 182 C140 172 186 122 200 40 Z" transform="translate(31 38) scale(0.9)" fill="none" stroke="#B9D8C6" stroke-width="2.5" stroke-dasharray="14 10"/><path d="M240 702 L292 470 L344 702" fill="none" stroke="#B9D8C6" stroke-width="2.5"/><circle cx="292" cy="452" r="7" fill="none" stroke="#B9D8C6" stroke-width="2.5"/><path d="M440 400 V650 M428 420 L440 400 L452 420 M428 630 L440 650 L452 630" fill="none" stroke="#B9D8C6" stroke-width="3"/><path d="M538 515 L538 541 L514 528 Z" fill="#B9D8C6"/><path d="M478 198 L484 224 L460 214 Z" fill="#B9D8C6"/></svg>
+<div class="piece-label hand a-label" style="left:1230px; top:340px"><p class="pl-big">自我介紹</p><p class="pl-small">前片　裁一片</p></div>
+<h1 class="name a-1">黃裕棻</h1>
+<p class="en hand a-2">Naomi Huang</p>
+<p class="role a-3">服裝設計、策展企劃、影像與文字</p>
+<p class="foot">輔仁大學織品服裝學系　前 Lin Hui Chi 高級訂製服設計助理</p>
 <aside>大家好，我是黃裕棻，英文名字是 Naomi。我是輔仁大學織品服裝學系畢業，曾經在婚紗高級訂製服品牌擔任設計助理。今天想用幾分鐘，讓大家認識我在做什麼、在乎什麼，以及接下來想往哪裡走。</aside>
 </section>
 <section id="about">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#D4A5A5"/></svg>
-<svg class="g g-dots" style="--d:3" aria-label="" width="192" height="112" viewBox="0 0 192 112"><circle cx="16" cy="14" r="7" fill="#D4A5A5"/><circle cx="48" cy="14" r="7" fill="#D4A5A5"/><circle cx="80" cy="14" r="7" fill="#D4A5A5"/><circle cx="112" cy="14" r="7" fill="#D4A5A5"/><circle cx="144" cy="14" r="7" fill="#D4A5A5"/><circle cx="176" cy="14" r="7" fill="#D4A5A5"/><circle cx="16" cy="42" r="7" fill="#D4A5A5"/><circle cx="48" cy="42" r="7" fill="#D4A5A5"/><circle cx="80" cy="42" r="7" fill="#D4A5A5"/><circle cx="112" cy="42" r="7" fill="#D4A5A5"/><circle cx="144" cy="42" r="7" fill="#D4A5A5"/><circle cx="176" cy="42" r="7" fill="#D4A5A5"/><circle cx="16" cy="70" r="7" fill="#D4A5A5"/><circle cx="48" cy="70" r="7" fill="#D4A5A5"/><circle cx="80" cy="70" r="7" fill="#D4A5A5"/><circle cx="112" cy="70" r="7" fill="#D4A5A5"/><circle cx="144" cy="70" r="7" fill="#D4A5A5"/><circle cx="176" cy="70" r="7" fill="#D4A5A5"/><circle cx="16" cy="98" r="7" fill="#D4A5A5"/><circle cx="48" cy="98" r="7" fill="#D4A5A5"/><circle cx="80" cy="98" r="7" fill="#D4A5A5"/><circle cx="112" cy="98" r="7" fill="#D4A5A5"/><circle cx="144" cy="98" r="7" fill="#D4A5A5"/><circle cx="176" cy="98" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">ABOUT ME · 關於我</p>
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="dt-about" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="2" fill="#D3D6CD"/></pattern></defs><rect width="1920" height="1080" fill="url(#dt-about)"/></svg>
 <h2>把服裝的空間與美感，<br>轉譯成文字、影像與展覽</h2>
-<div class="ab">
-<div class="ab-lead">
-<p class="body">我是 Naomi，一個從服裝設計出發、正在往策展與文字轉譯延伸的人。我喜歡手作、閱讀與攝影，習慣寫日記與隨筆，也喜歡在展覽和博物館裡慢慢看。</p>
-<div class="pills">
-<p class="pill fill in" style="--i:2">適應快</p>
-<p class="pill in" style="--i:3">留意細節</p>
-<p class="pill soft in" style="--i:4">同理心</p>
-<p class="pill fill tilt fo" style="--i:5">臨危不亂</p>
+<div class="about-body">
+<div class="about-lead">
+<p class="lead">我是 Naomi，從服裝設計出發，正在往策展與文字轉譯延伸。我喜歡手作、閱讀與攝影，習慣寫日記與隨筆，也喜歡在展覽和博物館裡慢慢看。</p>
+<div class="traits">
+<p class="trait hand">適應快</p>
+<p class="trait hand">留意細節</p>
+<p class="trait hand">同理心</p>
+<p class="trait hand">臨危不亂</p>
 </div>
 </div>
-<div class="ab-stats">
-<div class="stat dark-stat in" style="--i:1"><p class="big">2024</p><p class="cap">輔仁大學 織品服裝學系 服飾設計組 畢業</p></div>
-<div class="stat light-stat shift in" style="--i:2"><p class="big">1 年+</p><p class="cap">婚紗高級訂製服 設計助理暨禮服修改師</p></div>
+<div class="tags">
+<div class="tag"><x-shape kind="ellipse" class="tag-hole"></x-shape><p class="big">2024</p><p class="cap">輔仁大學織品服裝學系<br>服飾設計組畢業</p></div>
+<div class="tag"><x-shape kind="ellipse" class="tag-hole"></x-shape><p class="big">1 年+</p><p class="cap">婚紗高級訂製服<br>設計助理暨禮服修改師</p></div>
 </div>
 </div>
 <aside>用一句話介紹自己：我想把服裝設計訓練出來的空間感和美感，轉譯成文字、影像和展覽。我的個性是適應很快、很注意細節，面對臨時狀況也能冷靜處理——這些都是在婚紗工作室和時裝週後台磨出來的。</aside>
 </section>
-<section id="work" class="dark">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#8A4F42"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">SELECTED WORK · 代表經歷</p>
-<h2>婚紗禮服，<br>從一張手稿到一場婚禮</h2>
-<div class="wk">
-<p class="body">在 Lin Hui Chi 高級訂製服的一年多，我參與了禮服從設計到交付的完整流程。</p>
-<div class="steps">
-<div class="step in" style="--i:1"><p class="sn">1</p><p class="st">設計發想、手繪設計圖與修改</p></div>
-<div class="step in" style="--i:2"><p class="sn">2</p><p class="st">接待新娘，討論訂製需求與試穿調整</p></div>
-<div class="step in" style="--i:3"><p class="sn">3</p><p class="st">型錄拍攝與攝影棚工作</p></div>
-<div class="step in" style="--i:4"><p class="sn">4</p><p class="st">布料採購與廠商洽談</p></div>
+<section id="work">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="dt-work" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="2" fill="#D3D6CD"/></pattern></defs><rect width="1920" height="1080" fill="url(#dt-work)"/></svg>
+<h2>婚紗禮服，<br>從手稿到婚禮</h2>
+<div class="work-col">
+<p class="lead">在 Lin Hui Chi 高級訂製服的一年多，我參與禮服從設計到交付的完整流程。</p>
+<div class="seam">
+<div class="stepline"><p class="sn">1</p><p class="st">設計發想、手繪設計圖與修改</p></div>
+<div class="stepline"><p class="sn">2</p><p class="st">接待新娘，討論訂製需求與試穿</p></div>
+<div class="stepline"><p class="sn">3</p><p class="st">型錄拍攝與攝影棚工作</p></div>
+<div class="stepline"><p class="sn">4</p><p class="st">布料採購與廠商洽談</p></div>
 </div>
 </div>
-<img src="assets/work.jpg" alt="禮服作品集：六套晚禮服與婚紗造型" id="db0734d5" style="position:absolute; top:calc(50% + 191.59px); left:calc(50% + 412.18px); width:639.52px; height:389.26px; transform:translate(-50%, -50%)">
-<aside>這是我最有代表性的經歷。在婚紗工作室，我從手稿開始畫設計圖，再和新娘一起討論、試穿、修改，直到婚禮當天穿上。除了設計，我也參與型錄拍攝和布料採購，所以對從設計到銷售的整個流程都很熟悉。（右邊可以放上作品集的照片。）</aside>
+<img src="assets/work.jpg" alt="禮服作品集：六套晚禮服與婚紗造型" id="db0734d5" style="position:absolute; left:1000px; top:300px; width:792px; height:446px; object-fit:cover">
+<p class="photo-cap hand">禮服作品集節錄</p>
+<aside>這是我最有代表性的經歷。在婚紗工作室，我從手稿開始畫設計圖，再和新娘一起討論、試穿、修改，直到婚禮當天穿上。除了設計，我也參與型錄拍攝和布料採購，所以對從設計到銷售的整個流程都很熟悉。</aside>
 </section>
-<section id="skills">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#D4A5A5"/></svg>
-<svg class="g g-dots" style="--d:3" aria-label="" width="192" height="112" viewBox="0 0 192 112"><circle cx="16" cy="14" r="7" fill="#D4A5A5"/><circle cx="48" cy="14" r="7" fill="#D4A5A5"/><circle cx="80" cy="14" r="7" fill="#D4A5A5"/><circle cx="112" cy="14" r="7" fill="#D4A5A5"/><circle cx="144" cy="14" r="7" fill="#D4A5A5"/><circle cx="176" cy="14" r="7" fill="#D4A5A5"/><circle cx="16" cy="42" r="7" fill="#D4A5A5"/><circle cx="48" cy="42" r="7" fill="#D4A5A5"/><circle cx="80" cy="42" r="7" fill="#D4A5A5"/><circle cx="112" cy="42" r="7" fill="#D4A5A5"/><circle cx="144" cy="42" r="7" fill="#D4A5A5"/><circle cx="176" cy="42" r="7" fill="#D4A5A5"/><circle cx="16" cy="70" r="7" fill="#D4A5A5"/><circle cx="48" cy="70" r="7" fill="#D4A5A5"/><circle cx="80" cy="70" r="7" fill="#D4A5A5"/><circle cx="112" cy="70" r="7" fill="#D4A5A5"/><circle cx="144" cy="70" r="7" fill="#D4A5A5"/><circle cx="176" cy="70" r="7" fill="#D4A5A5"/><circle cx="16" cy="98" r="7" fill="#D4A5A5"/><circle cx="48" cy="98" r="7" fill="#D4A5A5"/><circle cx="80" cy="98" r="7" fill="#D4A5A5"/><circle cx="112" cy="98" r="7" fill="#D4A5A5"/><circle cx="144" cy="98" r="7" fill="#D4A5A5"/><circle cx="176" cy="98" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">SKILLS · 技能</p>
-<h2>雙手、軟體與語言</h2>
-<div class="sk">
-<div class="skc in" style="--i:0"><p class="glyph">手</p><h3>手作工藝</h3><div class="chips"><p class="chip">服裝車縫</p><p class="chip">立體剪裁</p><p class="chip">婚紗禮服修改</p><p class="chip">水彩</p></div></div>
-<div class="skc hot drop in" style="--i:1"><p class="glyph">數</p><h3>數位工具</h3><div class="chips"><p class="chip">Photoshop</p><p class="chip">Illustrator</p><p class="chip">InDesign</p><p class="chip">Lightroom</p><p class="chip">Procreate</p><p class="chip">Clip Studio</p><p class="chip">Canva</p></div></div>
-<div class="skc in" style="--i:2"><p class="glyph">語</p><h3>語言與文字</h3><div class="chips"><p class="chip">中文（母語）</p><p class="chip">英文</p><p class="chip">日文 N5→N3</p><p class="chip">隨筆與閱讀筆記</p></div></div>
+<section id="skills" class="mat">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="mn-skills" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#2A6555" stroke-width="1.5"/></pattern><pattern id="mj-skills" width="240" height="240" patternUnits="userSpaceOnUse"><path d="M240 0H0V240" fill="none" stroke="#3C7D6A" stroke-width="2"/></pattern></defs><rect width="1920" height="1080" fill="url(#mn-skills)"/><rect width="1920" height="1080" fill="url(#mj-skills)"/></svg>
+<h2 style="color:var(--paper)">雙手、軟體與語言</h2>
+<div class="cols">
+<div class="col"><h3>手作工藝</h3><p class="items">服裝車縫<br>立體剪裁<br>婚紗禮服修改<br>水彩</p></div>
+<div class="col"><h3>數位工具</h3><p class="items">Photoshop、Illustrator<br>InDesign、Lightroom<br>Procreate、Clip Studio<br>Canva</p></div>
+<div class="col"><h3>語言與文字</h3><p class="items">中文（母語）<br>英文<br>日文，學習中 N5→N3<br>隨筆與閱讀筆記</p></div>
 </div>
 <aside>我的技能分三塊：第一是雙手——車縫、立裁、禮服修改，還有水彩。第二是數位工具，從 Adobe 全家桶到 Procreate、Clip Studio 都用得順手，修圖和排版也是日常。第三是語言和文字：除了中英文，我現在也在自學日文，平常會寫隨筆、整理閱讀筆記。</aside>
 </section>
-<section id="life" style="background:var(--paper)">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#D4A5A5"/></svg>
-<svg class="g g-dots" style="--d:3" aria-label="" width="192" height="112" viewBox="0 0 192 112"><circle cx="16" cy="14" r="7" fill="#D4A5A5"/><circle cx="48" cy="14" r="7" fill="#D4A5A5"/><circle cx="80" cy="14" r="7" fill="#D4A5A5"/><circle cx="112" cy="14" r="7" fill="#D4A5A5"/><circle cx="144" cy="14" r="7" fill="#D4A5A5"/><circle cx="176" cy="14" r="7" fill="#D4A5A5"/><circle cx="16" cy="42" r="7" fill="#D4A5A5"/><circle cx="48" cy="42" r="7" fill="#D4A5A5"/><circle cx="80" cy="42" r="7" fill="#D4A5A5"/><circle cx="112" cy="42" r="7" fill="#D4A5A5"/><circle cx="144" cy="42" r="7" fill="#D4A5A5"/><circle cx="176" cy="42" r="7" fill="#D4A5A5"/><circle cx="16" cy="70" r="7" fill="#D4A5A5"/><circle cx="48" cy="70" r="7" fill="#D4A5A5"/><circle cx="80" cy="70" r="7" fill="#D4A5A5"/><circle cx="112" cy="70" r="7" fill="#D4A5A5"/><circle cx="144" cy="70" r="7" fill="#D4A5A5"/><circle cx="176" cy="70" r="7" fill="#D4A5A5"/><circle cx="16" cy="98" r="7" fill="#D4A5A5"/><circle cx="48" cy="98" r="7" fill="#D4A5A5"/><circle cx="80" cy="98" r="7" fill="#D4A5A5"/><circle cx="112" cy="98" r="7" fill="#D4A5A5"/><circle cx="144" cy="98" r="7" fill="#D4A5A5"/><circle cx="176" cy="98" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">LIFE · 生活與興趣</p>
+<section id="life">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="dt-life" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="2" fill="#D3D6CD"/></pattern></defs><rect width="1920" height="1080" fill="url(#dt-life)"/></svg>
 <h2>工作之外的我</h2>
-<div class="bento">
-<div class="bx wide deep in" style="--i:0"><h3>閱讀</h3><p class="bt">藝術、哲學、社會學、心理學、女性主義</p></div>
-<div class="bx in" style="--i:1"><h3>攝影</h3><p class="bt">Fujifilm X-S10 隨手拍，再慢慢修圖</p></div>
-<div class="bx tilt fo" style="--i:2"><h3>咖啡</h3><p class="bt">每天從一杯咖啡開始</p></div>
-<div class="bx in" style="--i:3"><h3>運動</h3><p class="bt">跑步、瑜珈、重訓、爬山</p></div>
-<div class="bx in" style="--i:4"><h3>展覽與電影</h3><p class="bt">美術館、博物館、影集</p></div>
-<div class="bx wide blue in" style="--i:5"><h3>日本文化</h3><p class="bt">學日文、昭和美學、JoJo 的奇妙冒險</p></div>
+<div class="index">
+<div class="entry"><h3>閱讀</h3><p class="desc">藝術、哲學、社會學、心理學、女性主義</p></div>
+<div class="entry"><h3>運動</h3><p class="desc">跑步、瑜珈、重訓、爬山</p></div>
+<div class="entry"><h3>攝影</h3><p class="desc">Fujifilm X-S10 隨手拍，再慢慢修圖</p></div>
+<div class="entry"><h3>展覽與電影</h3><p class="desc">美術館、博物館、影集</p></div>
+<div class="entry"><h3>咖啡</h3><p class="desc">每天從一杯咖啡開始</p></div>
+<div class="entry"><h3>日本文化</h3><p class="desc">學日文、昭和美學、JoJo 的奇妙冒險</p></div>
 </div>
 <aside>工作之外，我幾乎每天都在讀書，範圍從藝術、哲學到心理學和女性主義。我用 Fujifilm X-S10 拍照，每天從一杯咖啡開始，也跑步、做瑜珈、爬山。最近在學日文，順便承認我是 JoJo 粉。</aside>
 </section>
-<section id="next" class="accent">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#D4A5A5"/></svg>
-<svg class="g g-dots" style="--d:3" aria-label="" width="192" height="112" viewBox="0 0 192 112"><circle cx="16" cy="14" r="7" fill="#FBF1EA"/><circle cx="48" cy="14" r="7" fill="#FBF1EA"/><circle cx="80" cy="14" r="7" fill="#FBF1EA"/><circle cx="112" cy="14" r="7" fill="#FBF1EA"/><circle cx="144" cy="14" r="7" fill="#FBF1EA"/><circle cx="176" cy="14" r="7" fill="#FBF1EA"/><circle cx="16" cy="42" r="7" fill="#FBF1EA"/><circle cx="48" cy="42" r="7" fill="#FBF1EA"/><circle cx="80" cy="42" r="7" fill="#FBF1EA"/><circle cx="112" cy="42" r="7" fill="#FBF1EA"/><circle cx="144" cy="42" r="7" fill="#FBF1EA"/><circle cx="176" cy="42" r="7" fill="#FBF1EA"/><circle cx="16" cy="70" r="7" fill="#FBF1EA"/><circle cx="48" cy="70" r="7" fill="#FBF1EA"/><circle cx="80" cy="70" r="7" fill="#FBF1EA"/><circle cx="112" cy="70" r="7" fill="#FBF1EA"/><circle cx="144" cy="70" r="7" fill="#FBF1EA"/><circle cx="176" cy="70" r="7" fill="#FBF1EA"/><circle cx="16" cy="98" r="7" fill="#FBF1EA"/><circle cx="48" cy="98" r="7" fill="#FBF1EA"/><circle cx="80" cy="98" r="7" fill="#FBF1EA"/><circle cx="112" cy="98" r="7" fill="#FBF1EA"/><circle cx="144" cy="98" r="7" fill="#FBF1EA"/><circle cx="176" cy="98" r="7" fill="#FBF1EA"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">WHAT'S NEXT · 接下來</p>
-<p class="quote">「將服裝設計領域的<span class="hl">空間與美感</span>思維，<br>結合我對<span class="hl">社會議題</span>的關懷，<br>和對<span class="hl">文字轉譯</span>的熱忱。」</p>
+<section id="next" class="chalk">
+<p class="quote hand">「將服裝設計領域的空間與美感思維，<br>結合我對社會議題的關懷，<br>和對文字轉譯的熱忱。」</p>
 <div class="dirs">
-<div class="dir in" style="--i:0"><p class="t">策展與展覽企劃</p><p class="d">把議題與美感，轉譯成可以走進去的空間</p></div>
-<div class="dir up in" style="--i:1"><p class="t">獨立接案設計</p><p class="d">繼續畫服裝與禮服設計圖</p></div>
-<div class="dir in" style="--i:2"><p class="t">咖啡與生活</p><p class="d">在日常裡接觸人、理解人</p></div>
+<div class="dir"><p class="t">策展與展覽企劃</p><p class="d">把議題轉譯成可以走進去的空間</p></div>
+<div class="dir"><p class="t">獨立接案設計</p><p class="d">繼續畫服裝與禮服設計圖</p></div>
+<div class="dir"><p class="t">咖啡與生活</p><p class="d">在日常裡接觸人、理解人</p></div>
 </div>
 <aside>接下來，我想把服裝設計訓練出來的空間與美感，結合我對社會議題的關心和對文字的熱情，往策展和展覽企劃發展。同時也會繼續接案畫設計圖，並把咖啡當成接觸人群的生活方式。</aside>
 </section>
-<section id="card" style="background:var(--paper2)">
-<x-shape kind="ellipse" class="g g-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g g-ring" style="--d:1"></x-shape>
-<svg class="g g-tri" style="--d:2" aria-label="" width="112" height="98" viewBox="0 0 112 98"><polygon points="56,0 112,98 0,98" fill="#D4A5A5"/></svg>
-<svg class="g g-dots" style="--d:3" aria-label="" width="192" height="112" viewBox="0 0 192 112"><circle cx="16" cy="14" r="7" fill="#D4A5A5"/><circle cx="48" cy="14" r="7" fill="#D4A5A5"/><circle cx="80" cy="14" r="7" fill="#D4A5A5"/><circle cx="112" cy="14" r="7" fill="#D4A5A5"/><circle cx="144" cy="14" r="7" fill="#D4A5A5"/><circle cx="176" cy="14" r="7" fill="#D4A5A5"/><circle cx="16" cy="42" r="7" fill="#D4A5A5"/><circle cx="48" cy="42" r="7" fill="#D4A5A5"/><circle cx="80" cy="42" r="7" fill="#D4A5A5"/><circle cx="112" cy="42" r="7" fill="#D4A5A5"/><circle cx="144" cy="42" r="7" fill="#D4A5A5"/><circle cx="176" cy="42" r="7" fill="#D4A5A5"/><circle cx="16" cy="70" r="7" fill="#D4A5A5"/><circle cx="48" cy="70" r="7" fill="#D4A5A5"/><circle cx="80" cy="70" r="7" fill="#D4A5A5"/><circle cx="112" cy="70" r="7" fill="#D4A5A5"/><circle cx="144" cy="70" r="7" fill="#D4A5A5"/><circle cx="176" cy="70" r="7" fill="#D4A5A5"/><circle cx="16" cy="98" r="7" fill="#D4A5A5"/><circle cx="48" cy="98" r="7" fill="#D4A5A5"/><circle cx="80" cy="98" r="7" fill="#D4A5A5"/><circle cx="112" cy="98" r="7" fill="#D4A5A5"/><circle cx="144" cy="98" r="7" fill="#D4A5A5"/><circle cx="176" cy="98" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq" style="--d:4"></div>
-<p class="eyebrow">BUSINESS CARD · 名片</p>
-<h2>名片正面與背面</h2>
+<section id="card">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="dt-card" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="2" fill="#D3D6CD"/></pattern></defs><rect width="1920" height="1080" fill="url(#dt-card)"/></svg>
+<h2>名片</h2>
 <div class="bcards">
-<div class="bc front">
-<div>
-<p class="bname">黃裕棻</p>
-<p class="ben">Naomi Huang</p>
+<div class="bc bc-front">
+<svg class="bc-grid" aria-label="" width="760" height="456" viewBox="0 0 760 456"><defs><pattern id="mn-card" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2A6555" stroke-width="1"/></pattern><pattern id="mj-card" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#3C7D6A" stroke-width="1.5"/></pattern></defs><rect width="760" height="456" fill="url(#mn-card)"/><rect width="760" height="456" fill="url(#mj-card)"/></svg>
+<div><p class="bname">黃裕棻</p><p class="ben hand">Naomi Huang</p></div>
+<p class="brole">服裝設計、策展企劃、影像與文字</p>
 </div>
-<p class="brole">服裝設計｜策展企劃｜影像與文字</p>
-</div>
-<div class="bc back">
+<div class="bc bc-back">
+<div class="bc-seam"></div>
+<p class="bhand hand">把空間與美感，轉譯成文字與展覽。</p>
 <div>
 <p class="bline"><span class="bk">Mail</span>　naominaomi09120912@gmail.com</p>
 <p class="bline"><span class="bk">IG</span>　@ffennn_____</p>
@@ -390,20 +240,15 @@ body.show-help #help { display: flex; }
 </div>
 </div>
 </div>
-<p class="caption">比例 90 × 54 mm（標準名片）・匯出 PDF 後裁切本頁兩張即可印刷</p>
+<p class="caption">標準名片 90 × 54 mm，左為正面、右為背面。匯出 PDF 後依外框裁切即可印刷。</p>
 <aside>名片頁：左邊是正面（名字與定位），右邊是背面（聯絡方式）。手機號碼請自行填入，或刪掉這一行。</aside>
 </section>
-<section id="thanks" class="dark" style="justify-content:center">
-<x-shape kind="ellipse" class="g c-disc" style="--d:0"></x-shape>
-<x-shape kind="ellipse" class="g c-ring" style="--d:1; left:1250px; top:440px; width:380px; height:380px"></x-shape>
-<x-shape kind="ellipse" class="g c-dot" style="--d:2"></x-shape>
-<svg class="g c-tri" style="--d:3" aria-label="" width="200" height="174" viewBox="0 0 200 174"><polygon points="100,0 200,174 0,174" fill="#D4A5A5"/></svg>
-<svg class="g c-dots" style="--d:4" aria-label="" width="256" height="160" viewBox="0 0 256 160"><circle cx="16" cy="16" r="7" fill="#D4A5A5"/><circle cx="48" cy="16" r="7" fill="#D4A5A5"/><circle cx="80" cy="16" r="7" fill="#D4A5A5"/><circle cx="112" cy="16" r="7" fill="#D4A5A5"/><circle cx="144" cy="16" r="7" fill="#D4A5A5"/><circle cx="176" cy="16" r="7" fill="#D4A5A5"/><circle cx="208" cy="16" r="7" fill="#D4A5A5"/><circle cx="240" cy="16" r="7" fill="#D4A5A5"/><circle cx="16" cy="48" r="7" fill="#D4A5A5"/><circle cx="48" cy="48" r="7" fill="#D4A5A5"/><circle cx="80" cy="48" r="7" fill="#D4A5A5"/><circle cx="112" cy="48" r="7" fill="#D4A5A5"/><circle cx="144" cy="48" r="7" fill="#D4A5A5"/><circle cx="176" cy="48" r="7" fill="#D4A5A5"/><circle cx="208" cy="48" r="7" fill="#D4A5A5"/><circle cx="240" cy="48" r="7" fill="#D4A5A5"/><circle cx="16" cy="80" r="7" fill="#D4A5A5"/><circle cx="48" cy="80" r="7" fill="#D4A5A5"/><circle cx="80" cy="80" r="7" fill="#D4A5A5"/><circle cx="112" cy="80" r="7" fill="#D4A5A5"/><circle cx="144" cy="80" r="7" fill="#D4A5A5"/><circle cx="176" cy="80" r="7" fill="#D4A5A5"/><circle cx="208" cy="80" r="7" fill="#D4A5A5"/><circle cx="240" cy="80" r="7" fill="#D4A5A5"/><circle cx="16" cy="112" r="7" fill="#D4A5A5"/><circle cx="48" cy="112" r="7" fill="#D4A5A5"/><circle cx="80" cy="112" r="7" fill="#D4A5A5"/><circle cx="112" cy="112" r="7" fill="#D4A5A5"/><circle cx="144" cy="112" r="7" fill="#D4A5A5"/><circle cx="176" cy="112" r="7" fill="#D4A5A5"/><circle cx="208" cy="112" r="7" fill="#D4A5A5"/><circle cx="240" cy="112" r="7" fill="#D4A5A5"/><circle cx="16" cy="144" r="7" fill="#D4A5A5"/><circle cx="48" cy="144" r="7" fill="#D4A5A5"/><circle cx="80" cy="144" r="7" fill="#D4A5A5"/><circle cx="112" cy="144" r="7" fill="#D4A5A5"/><circle cx="144" cy="144" r="7" fill="#D4A5A5"/><circle cx="176" cy="144" r="7" fill="#D4A5A5"/><circle cx="208" cy="144" r="7" fill="#D4A5A5"/><circle cx="240" cy="144" r="7" fill="#D4A5A5"/></svg>
-<div class="g g-sq c-sq" style="--d:5"></div>
-<div class="frame"></div>
-<p class="eyebrow">THANK YOU</p>
+<section id="thanks" class="mat" style="justify-content:center">
+<svg class="bg" aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><pattern id="mn-thanks" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#2A6555" stroke-width="1.5"/></pattern><pattern id="mj-thanks" width="240" height="240" patternUnits="userSpaceOnUse"><path d="M240 0H0V240" fill="none" stroke="#3C7D6A" stroke-width="2"/></pattern></defs><rect width="1920" height="1080" fill="url(#mn-thanks)"/><rect width="1920" height="1080" fill="url(#mj-thanks)"/></svg>
+<svg class="piece a-piece" aria-label="洋裝後片版型" width="620" height="760" viewBox="0 0 620 760"><path d="M200 40 L460 92 C440 190 462 272 540 334 L512 720 L60 702 L60 182 C140 172 186 122 200 40 Z" fill="#245C4D" stroke="#B9D8C6" stroke-width="4"/><path d="M200 40 L460 92 C440 190 462 272 540 334 L512 720 L60 702 L60 182 C140 172 186 122 200 40 Z" transform="translate(31 38) scale(0.9)" fill="none" stroke="#B9D8C6" stroke-width="2.5" stroke-dasharray="14 10"/><path d="M240 702 L292 470 L344 702" fill="none" stroke="#B9D8C6" stroke-width="2.5"/><circle cx="292" cy="452" r="7" fill="none" stroke="#B9D8C6" stroke-width="2.5"/><path d="M440 400 V650 M428 420 L440 400 L452 420 M428 630 L440 650 L452 630" fill="none" stroke="#B9D8C6" stroke-width="3"/><path d="M538 515 L538 541 L514 528 Z" fill="#B9D8C6"/><path d="M478 198 L484 224 L460 214 Z" fill="#B9D8C6"/></svg>
+<div class="piece-label hand a-label" style="left:1230px; top:340px"><p class="pl-big">後片</p><p class="pl-small">裁一片</p></div>
 <h1 class="thanks">謝謝聆聽</h1>
-<p class="contact">黃裕棻 Naomi Huang<br>naominaomi09120912@gmail.com　・　IG @ffennn_____</p>
+<p class="contact">黃裕棻 Naomi Huang<br>naominaomi09120912@gmail.com<br>IG @ffennn_____</p>
 <aside>謝謝大家聽我介紹。如果對策展、服裝設計或攝影有興趣，歡迎找我聊聊，聯絡方式都在這裡。</aside>
 </section>
 </div>

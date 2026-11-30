@@ -20,32 +20,35 @@ VIEWER_CSS = """
 /* ---- stage viewer ---- */
 x-shape { display: block; box-sizing: border-box; }
 x-shape[kind="ellipse"] { border-radius: 50%; }
-html, body { margin: 0; height: 100%; background: #1E0F17; overflow: hidden; }
+html, body { margin: 0; height: 100%; background: #0F2A23; overflow: hidden; }
 #stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
 #stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; display: none; overflow: hidden; }
 #stage > section.active { display: flex; }
+#stage > section { z-index: 0; }
+#stage .bg, #stage .bc-grid { z-index: -1; }
+#stage .bc { isolation: isolate; }
 section aside { display: none; }
 section p.pill { display: inline-block; }
 body.idle { cursor: none; }
-#progress { position: fixed; left: 0; bottom: 0; height: 5px; background: #D4A5A5; transition: width .3s ease; z-index: 5; }
-#hud { position: fixed; right: 16px; bottom: 14px; font: 14px/1 system-ui, sans-serif; color: #EAD3D3; z-index: 6; display: flex; gap: 6px; align-items: center; transition: opacity .3s; }
+#progress { position: fixed; left: 0; bottom: 0; height: 5px; background: #2E4FD1; transition: width .3s ease; z-index: 5; }
+#hud { position: fixed; right: 16px; bottom: 14px; font: 14px/1 system-ui, sans-serif; color: #B9D8C6; z-index: 6; display: flex; gap: 6px; align-items: center; transition: opacity .3s; }
 body.idle #hud { opacity: 0; }
-#hud button { background: rgba(30,15,23,.6); border: 1px solid #EAD3D3; color: inherit; border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
+#hud button { background: rgba(15,42,35,.6); border: 1px solid #B9D8C6; color: inherit; border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
 #blackout { position: fixed; inset: 0; background: #000; display: none; z-index: 9; }
 body.black #blackout { display: block; }
-#notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 38vh; overflow: auto; background: rgba(30,15,23,.94); color: #FBF1EA; font: 20px/1.6 "Noto Sans TC", system-ui, sans-serif; padding: 18px 28px 28px; display: none; z-index: 7; box-sizing: border-box; }
+#notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 38vh; overflow: auto; background: rgba(15,42,35,.95); color: #F3F4EF; font: 20px/1.6 "Noto Sans TC", system-ui, sans-serif; padding: 18px 28px 28px; display: none; z-index: 7; box-sizing: border-box; }
 body.show-notes #notes { display: block; }
-#notes .meta { font-size: 14px; color: #D4A5A5; letter-spacing: 2px; margin-bottom: 8px; display: flex; gap: 24px; }
-#help { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(30,15,23,.8); z-index: 8; }
+#notes .meta { font-size: 14px; color: #B9D8C6; letter-spacing: 2px; margin-bottom: 8px; display: flex; gap: 24px; }
+#help { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(15,42,35,.85); z-index: 8; }
 body.show-help #help { display: flex; }
-#help div { background: #FBF1EA; color: #3A1C2C; border-radius: 16px; padding: 28px 36px; font: 18px/1.9 "Noto Sans TC", system-ui, sans-serif; }
-#help kbd { display: inline-block; min-width: 28px; text-align: center; background: #E8D5C4; border-radius: 6px; padding: 0 8px; margin-right: 10px; font-family: inherit; }
+#help div { background: #F3F4EF; color: #1B1F1D; border-radius: 16px; padding: 28px 36px; font: 18px/1.9 "Noto Sans TC", system-ui, sans-serif; }
+#help kbd { display: inline-block; min-width: 28px; text-align: center; background: #DDE2D8; border-radius: 6px; padding: 0 8px; margin-right: 10px; font-family: inherit; }
 @media print {
   @page { size: 1920px 1080px; margin: 0; }
   html, body { overflow: visible; height: auto; background: none; }
   #stage { position: static; transform: none !important; width: auto; height: auto; }
   #stage > section { position: relative; display: flex !important; page-break-after: always; break-after: page; }
-  .in, .fo, .g, .g-sq { animation: none !important; }
+  .a-piece, .a-label, .a-1, .a-2, .a-3 { animation: none !important; }
   #hud, #progress, #notes, #help, #blackout { display: none !important; }
 }
 """
@@ -136,7 +139,7 @@ def main():
 <title>{html.escape(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap">
 <style>
 {css}
 {VIEWER_CSS}
