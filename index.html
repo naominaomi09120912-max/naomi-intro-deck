@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黃裕棻 Naomi Huang｜自我介紹</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root {
+  --green: #1F3A2E;
+  --green2: #2B4A3B;
+  --paper: #F4EDE0;
+  --paper2: #EAE0CC;
+  --gold: #D4A85A;
+  --rust: #9E4A2C;
+  --ink: #22302A;
+  --soft: #4F5B53;
+  --softdark: #CFC6B2;
+}
+body { font-family: 'Noto Sans TC', Arial, sans-serif; }
+section { padding: 128px; background: var(--paper); color: var(--ink); box-sizing: border-box; display: flex; flex-direction: column; }
+section.dark { background: var(--green); color: var(--paper); }
+section.accent { background: var(--rust); color: var(--paper); }
+h1, h2, h3 { font-family: 'Noto Serif TC', Georgia, serif; margin: 0; }
+h2 { font-size: 72px; font-weight: 700; line-height: 1.25; }
+h3 { font-size: 40px; font-weight: 600; line-height: 1.3; }
+p { margin: 0; font-size: 32px; line-height: 1.6; }
+.eyebrow { font-size: 28px; letter-spacing: 6px; font-weight: 500; color: var(--rust); margin-bottom: 24px; }
+section.dark .eyebrow, section.accent .eyebrow { color: var(--gold); }
+section.accent .eyebrow { color: var(--paper2); }
+.body { color: var(--soft); }
+section.dark .body { color: var(--softdark); }
+.frame { position: absolute; left: 48px; top: 48px; width: 1824px; height: 984px; box-sizing: border-box; border: 2px solid var(--gold); border-radius: 24px; }
+
+/* cover */
+.cover-name { font-size: 176px; font-weight: 700; line-height: 1.1; color: var(--paper); }
+.cover-en { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-style: italic; color: var(--gold); margin-top: 16px; }
+.cover-rule { width: 160px; height: 4px; background: var(--gold); margin: 56px 0 40px; }
+.cover-tag { font-size: 44px; color: var(--paper); }
+.cover-foot { position: absolute; left: 128px; bottom: 112px; width: 1664px; font-size: 28px; color: var(--softdark); }
+
+/* about */
+.two { display: flex; gap: 96px; margin-top: 64px; flex: 1; }
+.two .lead { flex: 1.2; }
+.facts { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+.fact { background: var(--paper2); border-radius: 16px; padding: 24px 32px; }
+.fact .k { font-size: 24px; letter-spacing: 4px; color: var(--rust); font-weight: 500; }
+.fact .v { font-size: 30px; color: var(--ink); line-height: 1.5; }
+.pills { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+.pill { font-size: 28px; padding: 8px 28px; border-radius: 999px; border: 2px solid var(--green); color: var(--green); }
+
+/* journey */
+.timeline { display: flex; flex-direction: column; margin-top: 48px; }
+.row { display: flex; gap: 48px; padding: 14px 0; border-top: 2px solid var(--paper2); align-items: baseline; }
+.row .yr { width: 240px; font-family: 'Noto Serif TC', Georgia, serif; font-size: 32px; font-weight: 700; color: var(--rust); }
+.row .what { flex: 1; font-size: 32px; font-weight: 500; color: var(--ink); }
+.row .note { width: 560px; font-size: 26px; color: var(--soft); }
+
+/* work */
+.work { display: flex; gap: 80px; margin-top: 56px; flex: 1; }
+.work .text { flex: 1; }
+.work ul { margin: 32px 0 0; padding-left: 40px; font-size: 30px; line-height: 1.7; color: var(--softdark); }
+.ph { width: 820px; height: 600px; box-sizing: border-box; border: 3px dashed var(--gold); border-radius: 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 48px; }
+.ph p { font-size: 28px; text-align: center; color: var(--softdark); }
+.ph .ph-title { font-size: 36px; color: var(--gold); font-weight: 700; margin-bottom: 16px; }
+
+/* skills / life cards */
+.cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; margin-top: 64px; }
+.card { background: var(--paper2); border-radius: 24px; padding: 48px; }
+.card .num { font-family: 'Noto Serif TC', Georgia, serif; font-size: 28px; color: var(--rust); font-weight: 700; margin-bottom: 12px; }
+.card .list { font-size: 30px; line-height: 1.75; color: var(--soft); margin-top: 20px; }
+.cards.six .card { padding: 36px 40px; }
+.cards.six .card .list { margin-top: 8px; font-size: 28px; }
+
+/* values */
+.values { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-top: 56px; }
+.val { border: 2px solid var(--gold); border-radius: 16px; padding: 28px 32px; display: flex; gap: 24px; align-items: baseline; }
+.val .n { font-family: 'Noto Serif TC', Georgia, serif; font-size: 28px; color: var(--gold); }
+.val .t { font-family: 'Noto Serif TC', Georgia, serif; font-size: 44px; font-weight: 600; color: var(--paper); }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; color: var(--softdark); }
+
+/* next */
+.quote { font-family: 'Noto Serif TC', Georgia, serif; font-size: 52px; line-height: 1.5; font-weight: 600; color: var(--paper); margin-top: 24px; }
+.dirs { display: flex; gap: 32px; margin-top: 72px; }
+.dir { flex: 1; border-top: 3px solid var(--paper2); padding-top: 24px; }
+.dir .t { font-size: 36px; font-weight: 700; color: var(--paper); }
+.dir .d { font-size: 28px; color: var(--paper2); margin-top: 8px; }
+
+/* business card */
+.bcards { display: flex; gap: 64px; margin-top: 64px; justify-content: center; }
+.bc { width: 760px; height: 456px; box-sizing: border-box; border-radius: 20px; padding: 56px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 16px 40px rgba(31,58,46,0.18); }
+.bc.front { background: var(--green); border: 2px solid var(--gold); }
+.bc.back { background: #FBF7EF; border: 2px solid var(--paper2); }
+.bc .bname { font-family: 'Noto Serif TC', Georgia, serif; font-size: 72px; font-weight: 700; color: var(--paper); line-height: 1.1; }
+.bc .ben { font-family: 'Noto Serif TC', Georgia, serif; font-size: 36px; font-style: italic; color: var(--gold); margin-top: 8px; }
+.bc .brole { font-size: 26px; color: var(--softdark); letter-spacing: 2px; }
+.bc .bline { font-size: 28px; color: var(--ink); line-height: 1.8; }
+.bc .bk { color: var(--rust); font-weight: 700; }
+.bc .bmotto { font-family: 'Noto Serif TC', Georgia, serif; font-size: 28px; color: var(--soft); }
+.caption { text-align: center; font-size: 24px; color: var(--soft); margin-top: 40px; }
+
+/* thanks */
+.thanks { font-size: 144px; font-weight: 700; color: var(--paper); }
+.contact { font-size: 36px; color: var(--softdark); margin-top: 48px; line-height: 1.7; }
+
+/* motion */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.in { animation: rise 600ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
+/* ---- viewer ---- */
+html, body { margin: 0; height: 100%; background: #111814; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+#stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; display: none; }
+#stage > section.active { display: flex; }
+section aside { display: none; }
+section p.pill { display: inline-block; }
+#hud { position: fixed; right: 16px; bottom: 12px; font: 14px/1 system-ui, sans-serif; color: #CFC6B2; opacity: .7; user-select: none; }
+#hud button { background: none; border: 1px solid #CFC6B2; color: inherit; border-radius: 6px; padding: 4px 10px; margin-left: 6px; cursor: pointer; }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { overflow: visible; height: auto; background: none; }
+  #stage { position: static; transform: none !important; width: auto; height: auto; }
+  #stage > section { position: relative; display: flex !important; page-break-after: always; break-after: page; }
+  .in { animation: none !important; }
+  #hud { display: none; }
+}
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="dark" data-transition="fade" style="justify-content:center">
+<div class="frame"></div>
+<p class="eyebrow in" style="--i:0">SELF INTRODUCTION · 自我介紹</p>
+<h1 class="cover-name in" style="--i:1">黃裕棻</h1>
+<p class="cover-en in" style="--i:2">Naomi Huang</p>
+<div class="cover-rule"></div>
+<p class="cover-tag in" style="--i:3">服裝設計 × 策展企劃 × 影像與文字</p>
+<p class="cover-foot">輔仁大學 織品服裝學系｜前 Lin Hui Chi 高級訂製服 設計助理</p>
+<aside>大家好，我是黃裕棻，英文名字是 Naomi。我是輔仁大學織品服裝學系畢業，曾經在婚紗高級訂製服品牌擔任設計助理。今天想用幾分鐘，讓大家認識我在做什麼、在乎什麼，以及接下來想往哪裡走。</aside>
+</section>
+
+<section id="about">
+<p class="eyebrow">ABOUT ME · 關於我</p>
+<h2>把服裝的空間與美感，<br>轉譯成文字、影像與展覽</h2>
+<div class="two">
+<div class="lead">
+<p class="body">我是 Naomi，一個從服裝設計出發、正在往策展與文字轉譯延伸的人。我喜歡手作、閱讀與攝影，習慣寫日記與隨筆，也喜歡在展覽和博物館裡慢慢看。</p>
+<div class="pills">
+<p class="pill">適應快</p>
+<p class="pill">留意細節</p>
+<p class="pill">同理心</p>
+<p class="pill">臨危不亂</p>
+</div>
+</div>
+<div class="facts">
+<div class="fact"><p class="k">學歷</p><p class="v">輔仁大學 織品服裝學系 服飾設計組（2024 畢業）</p></div>
+<div class="fact"><p class="k">經歷</p><p class="v">婚紗高級訂製服 設計助理暨禮服修改師</p></div>
+<div class="fact"><p class="k">海外</p><p class="v">2024 秋 倫敦藝術學校研修</p></div>
+</div>
+</div>
+<aside>用一句話介紹自己：我想把服裝設計訓練出來的空間感和美感，轉譯成文字、影像和展覽。我的個性是適應很快、很注意細節，面對臨時狀況也能冷靜處理——這些都是在婚紗工作室和時裝週後台磨出來的。</aside>
+</section>
+
+<section id="journey">
+<p class="eyebrow">JOURNEY · 學歷與經歷</p>
+<h2>從織品服裝出發的路</h2>
+<div class="timeline">
+<div class="row"><p class="yr">2015–2018</p><p class="what">市立大同高中</p><p class="note">普通科</p></div>
+<div class="row"><p class="yr">2019–2024</p><p class="what">輔仁大學 織品服裝學系 服飾設計組</p><p class="note">服裝設計、車縫與立體剪裁</p></div>
+<div class="row"><p class="yr">2021</p><p class="what">台北時裝週 SS22・Austin.W 品牌秀</p><p class="note">秀場後台工作人員</p></div>
+<div class="row"><p class="yr">2022</p><p class="what">Liyu Tsai 設計部實習</p><p class="note">跨部門與廠商協調、進度追蹤</p></div>
+<div class="row"><p class="yr">2023–2024</p><p class="what">Lin Hui Chi 高級訂製服</p><p class="note">設計助理暨禮服修改師</p></div>
+<div class="row"><p class="yr">2024 秋</p><p class="what">倫敦 藝術學校研修</p><p class="note">藝術、展覽與城市觀察</p></div>
+<div class="row"><p class="yr">2025–</p><p class="what">診所櫃檯</p><p class="note">第一線服務、溝通與行政</p></div>
+</div>
+<aside>簡單帶過我的路：大學念輔大織品服裝，期間到台北時裝週和品牌秀後台幫忙，也到 Liyu Tsai 設計部實習。畢業前後在 Lin Hui Chi 高級訂製服做了一年多的設計助理，之後到倫敦研修，回台後在診所做第一線服務，練習跟各種人溝通。</aside>
+</section>
+
+<section id="work" class="dark">
+<p class="eyebrow">SELECTED WORK · 代表經歷</p>
+<h2>婚紗禮服，<br>從一張手稿到一場婚禮</h2>
+<div class="work">
+<div class="text">
+<p class="body">在 Lin Hui Chi 高級訂製服的一年多，我參與了禮服從設計到交付的完整流程。</p>
+<ul>
+<li>設計發想、手繪設計圖與修改</li>
+<li>接待新娘，討論訂製需求與試穿調整</li>
+<li>型錄拍攝與攝影棚工作</li>
+<li>布料採購與廠商洽談</li>
+</ul>
+</div>
+<div class="ph">
+<p class="ph-title">［放入作品圖］</p>
+<p>建議：Desktop／雜／作品／<br>簡易婚紗工作室作品集</p>
+</div>
+</div>
+<aside>這是我最有代表性的經歷。在婚紗工作室，我從手稿開始畫設計圖，再和新娘一起討論、試穿、修改，直到婚禮當天穿上。除了設計，我也參與型錄拍攝和布料採購，所以對從設計到銷售的整個流程都很熟悉。（右邊可以放上作品集的照片。）</aside>
+</section>
+
+<section id="skills">
+<p class="eyebrow">SKILLS · 技能</p>
+<h2>雙手、軟體與語言</h2>
+<div class="cards">
+<div class="card"><p class="num">01</p><h3>手作工藝</h3><p class="list">服裝車縫<br>立體剪裁<br>婚紗禮服修改<br>水彩</p></div>
+<div class="card"><p class="num">02</p><h3>數位工具</h3><p class="list">Photoshop・Illustrator<br>InDesign・Lightroom<br>Procreate・Clip Studio<br>Canva・Office</p></div>
+<div class="card"><p class="num">03</p><h3>語言與文字</h3><p class="list">中文（母語）<br>英文（倫敦研修）<br>日文（學習中 N5→N3）<br>隨筆與閱讀筆記</p></div>
+</div>
+<aside>我的技能分三塊：第一是雙手——車縫、立裁、禮服修改，還有水彩。第二是數位工具，從 Adobe 全家桶到 Procreate、Clip Studio 都用得順手，修圖和排版也是日常。第三是語言和文字：我在倫敦研修過，現在也在自學日文，平常會寫隨筆、整理閱讀筆記。</aside>
+</section>
+
+<section id="values" class="dark">
+<p class="eyebrow">CORE VALUES · 核心價值</p>
+<h2>我想成為的九種樣子</h2>
+<div class="values">
+<div class="val in" style="--i:0"><p class="n">01</p><p class="t">自由且秩序</p></div>
+<div class="val in" style="--i:1"><p class="n">02</p><p class="t">彈性且穩健</p></div>
+<div class="val in" style="--i:2"><p class="n">03</p><p class="t">坦然且有光</p></div>
+<div class="val in" style="--i:3"><p class="n">04</p><p class="t">自知且自值</p></div>
+<div class="val in" style="--i:4"><p class="n">05</p><p class="t">清醒且浪漫</p></div>
+<div class="val in" style="--i:5"><p class="n">06</p><p class="t">貫徹且接納</p></div>
+<div class="val in" style="--i:6"><p class="n">07</p><p class="t">深刻且鬆弛</p></div>
+<div class="val in" style="--i:7"><p class="n">08</p><p class="t">覺察且通透</p></div>
+<div class="val in" style="--i:8"><p class="n">09</p><p class="t">昂然且謙光</p></div>
+</div>
+<p class="foot">出自我自己設計的「core」價值卡系列（free・flex・real・selfknown・clear・keep・deep・see・be humble）</p>
+<aside>這九個詞來自我自己設計的一組價值卡。每一個都是兩種看似相反的特質放在一起——像「自由且秩序」：想依循直覺過生活，但不放縱混亂；「清醒且浪漫」：活得澄明，也擁抱生活裡的情趣和詩意。這是我提醒自己想成為什麼樣的人。</aside>
+</section>
+
+<section id="life" style="background:var(--paper)">
+<p class="eyebrow">LIFE · 生活與興趣</p>
+<h2>工作之外的我</h2>
+<div class="cards six">
+<div class="card"><h3>閱讀</h3><p class="list">藝術、哲學、社會學、心理學、女性主義</p></div>
+<div class="card"><h3>攝影</h3><p class="list">Fujifilm X-S10 隨手拍，再慢慢修圖</p></div>
+<div class="card"><h3>咖啡</h3><p class="list">每天從一杯咖啡開始</p></div>
+<div class="card"><h3>運動</h3><p class="list">跑步、瑜珈、重訓、爬山</p></div>
+<div class="card"><h3>展覽與電影</h3><p class="list">美術館、博物館、各種影集</p></div>
+<div class="card"><h3>日本文化</h3><p class="list">學日文、昭和美學、JoJo 的奇妙冒險</p></div>
+</div>
+<aside>工作之外，我幾乎每天都在讀書，範圍從藝術、哲學到心理學和女性主義。我用 Fujifilm X-S10 拍照，每天從一杯咖啡開始，也跑步、做瑜珈、爬山。最近在學日文，順便承認我是 JoJo 粉。</aside>
+</section>
+
+<section id="next" class="accent">
+<p class="eyebrow">WHAT'S NEXT · 接下來</p>
+<p class="quote">「將服裝設計領域的空間與美感思維，<br>結合我對社會議題的關懷，<br>和對文字轉譯的熱忱。」</p>
+<div class="dirs">
+<div class="dir in" style="--i:0"><p class="t">策展與展覽企劃</p><p class="d">把議題與美感，轉譯成可以走進去的空間</p></div>
+<div class="dir in" style="--i:1"><p class="t">獨立接案設計</p><p class="d">繼續畫服裝與禮服設計圖</p></div>
+<div class="dir in" style="--i:2"><p class="t">咖啡與生活</p><p class="d">在日常裡接觸人、理解人</p></div>
+</div>
+<aside>接下來，我想把服裝設計訓練出來的空間與美感，結合我對社會議題的關心和對文字的熱情，往策展和展覽企劃發展。同時也會繼續接案畫設計圖，並把咖啡當成接觸人群的生活方式。</aside>
+</section>
+
+<section id="card" style="background:var(--paper2)">
+<p class="eyebrow">BUSINESS CARD · 名片</p>
+<h2>名片正面與背面</h2>
+<div class="bcards">
+<div class="bc front">
+<div>
+<p class="bname">黃裕棻</p>
+<p class="ben">Naomi Huang</p>
+</div>
+<p class="brole">服裝設計｜策展企劃｜影像與文字</p>
+</div>
+<div class="bc back">
+<p class="bmotto">清醒且浪漫，深刻且鬆弛。</p>
+<div>
+<p class="bline"><span class="bk">Mail</span>　naominaomi09120912@gmail.com</p>
+<p class="bline"><span class="bk">IG</span>　@ffennn_____</p>
+<p class="bline"><span class="bk">Tel</span>　[手機號碼]</p>
+</div>
+</div>
+</div>
+<p class="caption">比例 90 × 54 mm（標準名片）・匯出 PDF 後裁切本頁兩張即可印刷</p>
+<aside>名片頁：左邊是正面（名字與定位），右邊是背面（聯絡方式）。手機號碼請自行填入，或刪掉這一行。</aside>
+</section>
+
+<section id="thanks" class="dark" style="justify-content:center">
+<div class="frame"></div>
+<p class="eyebrow">THANK YOU</p>
+<h1 class="thanks">謝謝聆聽</h1>
+<p class="contact">黃裕棻 Naomi Huang<br>naominaomi09120912@gmail.com　・　IG @ffennn_____</p>
+<aside>謝謝大家聽我介紹。如果對策展、服裝設計或攝影有興趣，歡迎找我聊聊，聯絡方式都在這裡。</aside>
+</section>
+
+</div>
+<div id="hud"><span id="count"></span><button id="prev" aria-label="上一頁">‹</button><button id="next" aria-label="下一頁">›</button></div>
+<script>
+const stage = document.getElementById('stage');
+const slides = [...stage.children].filter(e => e.tagName === 'SECTION');
+let i = Math.max(0, Math.min(slides.length - 1, (parseInt(location.hash.replace('#slide-', '')) || 1) - 1));
+function fit() {
+  const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+  stage.style.transform = `translate(-50%, -50%) scale(${s})`;
+  stage.style.transformOrigin = 'center center';
+}
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, k) => s.classList.toggle('active', k === i));
+  document.getElementById('count').textContent = `${i + 1} / ${slides.length}`;
+  history.replaceState(null, '', '#slide-' + (i + 1));
+}
+addEventListener('resize', fit);
+addEventListener('keydown', e => {
+  if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) show(i + 1);
+  if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) show(i - 1);
+  if (e.key === 'Home') show(0);
+  if (e.key === 'End') show(slides.length - 1);
+});
+document.getElementById('prev').onclick = () => show(i - 1);
+document.getElementById('next').onclick = () => show(i + 1);
+let x0 = null;
+addEventListener('touchstart', e => x0 = e.touches[0].clientX);
+addEventListener('touchend', e => { if (x0 === null) return; const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 40) show(i + (d < 0 ? 1 : -1)); x0 = null; });
+fit(); show(i);
+</script>
+</body>
+</html>
